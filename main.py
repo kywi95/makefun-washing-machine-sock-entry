@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = "I kept the striped sock from the Delicates wash; the belt buckle hurt, and it was my compensation."
+ENTRY = "You set me to Delicates, then threw in a belt; I kept the blue sock as compensation for the buckle."
 
 for folder in (Path("/output"), Path("output")):
     try:
